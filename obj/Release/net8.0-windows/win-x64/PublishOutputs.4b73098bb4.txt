@@ -1,0 +1,2 @@
+D:\Bluetooth\BluetoothKeepAlive\publish\BluetoothKeepAlive.pdb
+D:\Bluetooth\BluetoothKeepAlive\publish\BluetoothKeepAlive.exe
